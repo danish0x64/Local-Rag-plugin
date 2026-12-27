@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "local-filesystem-rag": {
+      "command": "D:\\\\PATH\\\\TO\\\\lmstudio_rag\\\\.venv\\\\Scripts\\\\python.exe",
+      "args": ["D:\\\\PATH\\\\TO\\\\lmstudio_rag\\\\rag_server.py"],
+      "env": {
+        "RAG_EMBED_MODEL": "BAAI/bge-small-en-v1.5",
+        "RAG_TOP_K": "5",
+        "RAG_CHUNK_CHARS": "1100",
+        "RAG_CHUNK_OVERLAP": "160"
+      }
+    }
+  }
+}
